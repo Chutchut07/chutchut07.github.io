@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="home.html" class="nav-brand">Portfolio</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about-me.html">ABOUT ME</a></li>
+                <li><a href="gallery.html" class="active">GALLERY</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <h1>Gallery</h1>
+
+    <p>Pretty photos</p>
+
+    <section id="gallery">
+        <div class="gallery-grid">
+            <figure class="gallery-item"
+                    data-title="Waves along coastline"
+                    data-details="Stunning aerial shot of the Marmaris coastline with crashing waves and turquoise waters.">
+                <img src="assets/gallery/pexels-akbayfly-small.jpg" alt="waves">
+                <figcaption><a href="https://www.pexels.com/photo/aerial-view-of-waves-along-marmaris-coastline-35638164/" target="_blank">Waves along coastline</a></figcaption>
+            </figure>
+            <figure class="gallery-item"
+                    data-title="Waves along coastline"
+                    data-details="Stunning aerial shot of ocean waves crashing on rocky coastline, showcasing vibrant waters.">
+                <img src="assets/gallery/pexels-mert-tuncer-small.jpg" alt="waves">
+                <figcaption><a href="https://www.pexels.com/photo/aerial-view-of-ocean-waves-on-rocky-shoreline-37913676/" target="_blank">Rocky shoreline</a></figcaption>
+            </figure>
+            <figure class="gallery-item"
+                    data-title="Waves along coastline"
+                    data-details="Stunning aerial view of turquoise waves and sandy beach at Port Macquarie, Australia.">
+                <img src="assets/gallery/pexels-daniel-jurin-small.jpg" alt="emerald-sea">
+                <figcaption><a href="https://www.pexels.com/photo/ocean-wave-and-shore-during-day-2292960/" target="_blank">Emerald wave and shore</a></figcaption>
+            </figure>
+        </div>
+
+        <!-- Shared Expanded Image Viewer (Hidden by default) -->
+        <div id="image-modal" class="modal">
+          <div class="modal-card">
+            <button id="close-modal" class="close-btn">&times;</button>
+            <img id="modal-img" src="" alt="">
+            <div class="modal-details">
+              <h3 id="modal-title"></h3>
+              <p id="modal-text"></p>
+            </div>
+          </div>
+        </div>
+    </section>
+</body>
+</html>
