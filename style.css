@@ -1,0 +1,229 @@
+/* sdasd
+    asdasdasdasd
+*/
+
+:root {
+    --ocean-dark: #1B4965;
+    --ocean-light: #62B6CB;
+    --sand-light: #FAF6F0;
+    --sand-l-warm: #E6CCB2;
+    --sand-d-warm: #DDB892;
+}
+
+
+/* STUFF */
+.divider {
+    border: none;
+    height: 2px;
+    width: 70%;
+    margin: 2px auto;
+    background: linear-gradient(to right, transparent, var(--sand-d-warm), transparent);
+}
+
+
+/* NAVIGATION BAR */
+/* Sticky, full-width navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--ocean-dark);
+    padding: 16px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 3px solid var(--sand-d-warm);
+}
+  
+/* Site Title / Logo */
+.nav-brand {
+    color: var(--sand-light);
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+  
+/* Link List */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+  
+/* Individual Links */
+.nav-links a {
+    color: var(--sand-l-warm);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+  
+/* Hover Effect */
+.nav-links a:hover {
+    background-color: var(--ocean-light);
+    color: var(--ocean-dark);
+}
+
+/* Style for the currently selected link */
+.nav-links a.active {
+    background-color: var(--sand-d-warm);
+    color: var(--ocean-dark);
+    font-weight: bold;
+}
+
+
+/* BANNER */
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 200px;
+
+    color: var(--sand-light);
+    background-color: var(--ocean-light);
+    padding: 16px 32px;
+}
+
+.banner h1 {
+    font-size: 2.2rem;
+}
+
+
+/* GALLERY */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.gallery-item {
+    margin: 0;
+    background: #fffdf6;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px);    /* card lift on hover */
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item figcaption {
+    padding: 12px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.gallery-item figcaption a {
+    display: block;
+    color: var(--ocean-dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+  
+.gallery-item figcaption a:hover {
+    color: var(--ocean-light);          /* Lighter ocean blue on hover */
+}
+
+/* FULL-IMAGE VIEW MODAL */
+/* Darkened full-screen backdrop */
+.modal {
+    position: fixed;
+    inset: 0; /* Shorthand for top: 0; right: 0; bottom: 0; left: 0; */
+    background-color: rgba(27, 73, 101, 0.85); /* Deep ocean tint */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 200;
+
+    /* Hidden state */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+
+/* Visible state toggled by JS */
+.modal.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Side-by-side white/sand card */
+.modal-card {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap; /* Stacks vertically on small screens */
+    background-color: var(--sand-light);
+    border: 3px solid var(--ocean-dark);
+    border-radius: 10px;
+    max-width: 850px;
+    width: 100%;
+    overflow: hidden;
+
+    /* Smooth zoom-in animation */
+    transform: scale(0.92);
+    transition: transform 0.25s ease;
+}
+
+.modal.open .modal-card {
+    transform: scale(1);
+}
+
+/* Left side: Larger Image */
+.modal-card img {
+    flex: 1 1 55%;
+    max-height: 450px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Right side: Details Panel */
+.modal-details {
+    flex: 1 1 45%;
+    padding: 28px;
+    color: var(--ocean-dark);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.modal-details h3 {
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+}
+
+.modal-details p {
+    line-height: 1.6;
+    color: #4A6B7C;
+}
+
+/* Close ('X') Button */
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: var(--sand-l-warm);
+    cursor: pointer;
+}
