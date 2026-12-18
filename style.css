@@ -3,46 +3,193 @@
 */
 
 :root {
-    /* Colors, yayyyy */
 
-    /* PURPLE & PAPER COLORS */
+    /* ----------------------------------------
+        1. COLORS
+    ---------------------------------------- */
+
+    /* Paper */
     --paper: #F7F1E8;
     --paper-white: #FFFDF8;
     --paper-shadow: #D9CCBB;
+
+    /* Ink */
     --ink: #302B35;
-    --ink-muted: #5C5366; /* Added for secondary body/modal text */
+    --ink-muted: #5C5366;
+    --ink-light: #817788;
+
+    /* Purple */
     --purple: #B9A0D9;
     --purple-dark: #65458A;
+    --purple-light: #E9DFF4;
+
+    /* Pink */
     --pink: #E8C9D5;
-    --modal-backdrop: rgba(48, 43, 53, 0.85); /* Deep ink tint for modal overlay */
+    --pink-light: #F5E6EC;
 
-    /* (old) OCEAN COLORS */
-    /* --ocean-dark: #1B4965;
-    --ocean-light: #62B6CB;
-    --sand-light: #FAF6F0;
-    --sand-l-warm: #E6CCB2;
-    --sand-d-warm: #DDB892; */
+    /* Overlays */
+    --glass: rgba(255, 253, 248, 0.75);
+    --glass-border: rgba(101, 69, 138, 0.18);
+    --modal-backdrop: rgba(48, 43, 53, 0.85);
 
-    /* Values */
+
+    /* ----------------------------------------
+        2. TYPOGRAPHY
+    ---------------------------------------- */
+
+    --font-body: Georgia, serif;
+    --font-heading: Georgia, serif;
+    --font-notes: "Comic Sans MS", cursive;
+
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 2rem;
+    --text-3xl: 2.5rem;
+
+    --line-height-body: 1.7;
+    --line-height-heading: 1.2;
+
+
+    /* ----------------------------------------
+        3. DIMENSIONS
+    ---------------------------------------- */
+
     --navbar-height: 64px;
     --navbar-offset: 16px;
-    --total-navbar-height: calc(var(--navbar-height) + var(--navbar-offset) * 2);
 
-    /* Defaults */
-    --button-text-color: var(--ink);
+    --total-navbar-height:
+        calc(var(--navbar-height) + var(--navbar-offset) * 2);
+
+    --sidebar-width: 280px;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
     --border-radius: 8px;
-    /* and others... */
+    --border-radius-lg: 12px;
+    --border-radius-round: 50%;
+
+
+    /* ----------------------------------------
+        4. BORDERS
+    ---------------------------------------- */
+
+    --border-thin: 1px solid var(--paper-shadow);
+    --border-accent: 2px solid var(--purple);
+    --border-decorative: 3px solid var(--purple-dark);
+
+
+    /* ----------------------------------------
+        5. EFFECTS
+    ---------------------------------------- */
+
+    --shadow-light:
+        0 2px 6px rgba(48, 43, 53, 0.08);
+
+    --shadow-medium:
+        0 6px 14px rgba(48, 43, 53, 0.14);
+
+    --shadow-heavy:
+        0 8px 32px rgba(48, 43, 53, 0.20);
+
+    --blur-glass: blur(10px);
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.25s ease;
+
+
+    /* ----------------------------------------
+        6. DEFAULTS
+    ---------------------------------------- */
+
+    --body-background: var(--paper);
+    --body-color: var(--ink);
+
+    --heading-color: var(--purple-dark);
+    --paragraph-color: var(--ink);
+    --note-color: var(--ink-muted);
+
+    --button-background: var(--purple);
+    --button-text-color: var(--ink);
+
+    --card-background: var(--paper-white);
+    --card-border: var(--border-thin);
+
+    --link-color: var(--purple-dark);
+    --link-hover-color: var(--purple);
 }
 
 /* Elements past horizontal window size are hidden */
 body {
+    margin: 0;
     overflow-x: hidden;
-    background-color: var(--paper); /* Added warm paper base */
-    color: var(--ink);
+
+    background-color: var(--body-background);
+    position: relative;
+    color: var(--body-color);
+
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: var(--line-height-body);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(to right, rgba(168, 85, 247, 0.22) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(168, 85, 247, 0.22) 1px, transparent 1px);
+    background-size: 32px 32px;
+
+    /* Fades the grid from solid in the center to transparent at the edges */
+    -webkit-mask-image: radial-gradient(circle at center, black 35%, transparent 85%);
+    mask-image: radial-gradient(circle at center, black 35%, transparent 85%);
 }
 
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--total-navbar-height) + 16px);
+}
+
+a {
+    color: var(--link-color);
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--link-hover-color);
+}
+
+/* CONTENT LAYOUT */
+.content {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: var(--space-xl);
+}
+
+.section {
+    margin-bottom: var(--space-2xl);
+}
+
+.section-title {
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-sm);
+    border-bottom: var(--border-accent);
 }
 
 /* STUFF */
@@ -50,12 +197,79 @@ body {
     border: none;
     height: 2px;
     width: 70%;
-    margin: 2px auto;
+    margin: var(--space-lg) auto;
+
     background: linear-gradient(to right, transparent, var(--paper-shadow), transparent);
 }
 
-/* NAVIGATION BAR */
+.intro-panel {
+	background-color: rgba(255, 255, 255, 0.35);
+	border: 1px solid transparent;
+	border-radius: 12px;
 
+	transition:
+		transform 200ms ease,
+		box-shadow 200ms ease,
+		background-color 200ms ease,
+		border-color 200ms ease;
+}
+
+.intro-panel:hover {
+	transform: translateY(-5px);
+	background: rgba(255, 255, 255, 0.75);
+	border-color: var(--paper-shadow);
+	box-shadow: 0 8px 24px rgba(48, 43, 53, 0.10);
+	backdrop-filter: blur(8px);
+}
+
+
+/* TYPOGRAPHY */
+/* Main page title */
+h1 {
+    color: var(--heading-color);
+    font-size: var(--text-3xl);
+    line-height: var(--line-height-heading);
+}
+
+/* Section titles */
+h2 {
+    color: var(--heading-color);
+    font-size: var(--text-2xl);
+    line-height: var(--line-height-heading);
+}
+
+/* Subsection titles */
+h3 {
+    color: var(--purple-dark);
+    font-size: var(--text-xl);
+}
+
+/* Smaller headings */
+h4, h5, h6 {
+    color: var(--ink);
+}
+
+p {
+    color: var(--paragraph-color);
+    line-height: var(--line-height-body);
+    margin-bottom: var(--space-md);
+}
+
+/* Small annotations */
+small, .note {
+    color: var(--note-color);
+    font-size: var(--text-sm);
+}
+
+/* Handwritten-style annotations */
+.handwritten {
+    font-family: var(--font-notes);
+    color: var(--purple-dark);
+    font-size: var(--text-sm);
+}
+
+
+/* NAVIGATION BAR */
 /* Fixed, full-width navbar */
 .navbar {
     display: flex;
@@ -73,12 +287,12 @@ body {
     height: var(--navbar-height);
             
     /* Background Blur */
-    background-color: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    background-color: var(--glass);
+    backdrop-filter: var(--blur-glass);
+    -webkit-backdrop-filter: var(--blur-glass);
+
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-medium);
 }
 
 /* Sidebar Button */
@@ -168,14 +382,15 @@ body {
     overflow-y: auto;
             
     /* Background Blur */
-    background-color: rgba(255, 253, 248, 0.72);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(101, 69, 138, 0.18);
+    background-color: var(--glass);
+    backdrop-filter: var(--blur-glass);
+    -webkit-backdrop-filter: var(--blur-glass);
 
     border-top-right-radius: var(--border-radius);
     border-bottom-right-radius: var(--border-radius);
-    box-shadow: 0 6px 24px rgba(48, 43, 53, 0.12);
+    border: 1px solid var(--glass-border);
+    
+    box-shadow: var(--shadow-medium);
 }
 
 .sidebar.open {
@@ -363,4 +578,25 @@ body {
 
 .close-btn:hover {
     color: var(--purple);
+}
+
+
+/* RESPONSIVE DEFAULTS */
+@media (max-width: 768px) {
+
+    .content {
+        padding: var(--space-lg);
+    }
+
+    h1 {
+        font-size: var(--text-2xl);
+    }
+
+    h2 {
+        font-size: var(--text-xl);
+    }
+
+    .paper {
+        padding: var(--space-lg);
+    }
 }
