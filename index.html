@@ -21,16 +21,33 @@
         </nav>
     </div>
     <div id="nav-sidebar" class="sidebar">
-        <a href="index.html" class="active">HOME</a>
-        <a href="about-me.html">ABOUT ME</a>
-        <a href="gallery.html">GALLERY</a>
+        <div class="sidebar-group">
+            <div class="sidebar-item sidebar-entry">   
+                <a href="index.html" class="active">
+                    HOME
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="home-sec-list"
+                    aria-label="Expand Home Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="home-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="index.html#section-1" class="sidebar-item">
+                        SECTION 1
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- <a href="about-me.html">ABOUT ME</a>
+        <a href="gallery.html">GALLERY</a> -->
     </div>
-    <!-- <div class="banner">
-        <h1>Welcome home</h1>
-        <hr class="divider">
-        <p>&#10022; Home is where we belong &#10047;</p>
-    </div> -->
-    <section class="section paper">
+    
+    <section id="section-1" class="section paper">
         <h2>A little about me</h2>
     
         <h3>Things I enjoy</h3>

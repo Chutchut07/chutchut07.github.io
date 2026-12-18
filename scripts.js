@@ -1,4 +1,4 @@
-const navSidebar = document.getElementById("nav-sidebar");
+const navSidebar = document.querySelector("nav-sidebar");
 const sideNavBtn = document.getElementById("sidebar-button");
 
 sideNavBtn.addEventListener("click", () => {
@@ -6,6 +6,19 @@ sideNavBtn.addEventListener("click", () => {
     sideNavBtn.classList.toggle("active");
 });
 
+navSidebar.addEventListener("click", (e) => {
+    const button = e.target.closest("sidebar-list-toggle");
+
+    if (!button || !navSidebar.contains(button)) return;
+
+    const group = button.closest("sidebar-group");
+    const list  = group.querySelector("sidebar-list");
+
+    const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+    button.setAttribute("aria-expanded", String(!isExpanded));
+    list.classList.toggle("open", !isExpanded);
+});
 
 const modal = document.getElementById("image-modal");
 const modalImg = document.getElementById("modal-img");
