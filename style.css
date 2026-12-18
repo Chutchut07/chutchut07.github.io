@@ -405,7 +405,7 @@ small, .note {
 .sidebar-item a,
 a.sidebar-item {
     display: block;
-    color: var(--pink);
+    color: var(--purple-dark);
     text-decoration: none;
     font-weight: 500;
     padding: 6px 10px;
@@ -449,7 +449,7 @@ a.sidebar-item:hover {
 .sidebar-list-toggle {
     background: none;
     border: none;
-    color: var(--pink);
+    color: var(--purple);
     font-weight: 500;
     padding: 6px 10px;
     border-radius: 4px;
