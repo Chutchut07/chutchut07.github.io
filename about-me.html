@@ -21,11 +21,156 @@
         </nav>
     </div>
     <div id="nav-sidebar" class="sidebar">
-        <a href="index.html">HOME</a>
-        <a href="about-me.html" class="active">ABOUT ME</a>
-        <a href="gallery.html">GALLERY</a>
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="index.html">
+                    HOME
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="home-sec-list"
+                    aria-label="Expand Home Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="home-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="index.html#welcome" class="sidebar-item">
+                        Welcome to my little corner of the internet
+                    </a>
+                    <a href="index.html#short-intro" class="sidebar-item">
+                        A few things about me
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="about-me.html" class="active">
+                    ABOUT ME
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="aboutme-sec-list"
+                    aria-label="Expand About Me Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="aboutme-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="about-me.html#background" class="sidebar-item">
+                        Background
+                    </a>
+                    <a href="about-me.html#education" class="sidebar-item">
+                        Education
+                    </a>
+                    <a href="about-me.html#interests" class="sidebar-item">
+                        Interests
+                    </a>
+                    <a href="about-me.html#goals" class="sidebar-item">
+                        Goals
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="gallery.html">
+                    GALLERY
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="gallery-sec-list"
+                    aria-label="Expand About Me Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="gallery-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="gallery.html#gallery-intro" class="sidebar-item">
+                        Gallery Intro
+                    </a>
+                    <a href="gallery.html#gallery" class="sidebar-item">
+                        Gallery Grid
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <p>Hi! My name is Chadric, a web developer.</p>
+    <main>
+        <section class="section paper" id="background">
+            <h1>About Me</h1>
+    
+            <p>
+                My name is Chadric Agsalud. I am a college student currently
+                pursuing a degree in Information Technology.
+            </p>
+    
+            <p>
+                I've always been interested in creating things, whether
+                through art, programming, or experimenting with new ideas.
+                I enjoy understanding how things work rather than simply
+                memorizing how to use them.
+            </p>
+        </section>
+    
+        <section class="section paper" id="education">
+            <h2>Education and Learning</h2>
+    
+            <p>
+                My academic journey has helped me develop an appreciation
+                for problem-solving, creativity, and continuous learning.
+                I am currently expanding my knowledge of programming,
+                computer systems, and web development.
+            </p>
+    
+            <p>
+                Some of the technologies and tools I have explored include:
+            </p>
+    
+            <ul>
+                <li>Python</li>
+                <li>GDScript and the Godot game engine</li>
+                <li>Java</li>
+                <li>HTML and CSS</li>
+            </ul>
+        </section>
+    
+        <section class="section paper" id="interests">
+            <h2>Interests and Hobbies</h2>
+    
+            <p>
+                Outside academics, I enjoy traditional drawing, game
+                development, and exploring different creative ideas.
+                I also appreciate nature, particularly flowers and
+                interesting little creatures.
+            </p>
+        </section>
+    
+        <section class="section paper" id="goals">
+            <h2>Future Goals</h2>
+    
+            <p>
+                I hope to become a capable software developer and create
+                meaningful projects of my own. I am particularly interested
+                in game development and software engineering.
+            </p>
+    
+            <p>
+                My goal is to keep learning, improve my skills, and
+                eventually turn the ideas I have into finished projects
+                that others can enjoy and use.
+            </p>
+        </section>
+    </main>
 </body>
 </html>

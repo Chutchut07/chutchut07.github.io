@@ -21,71 +21,193 @@
         </nav>
     </div>
     <div id="nav-sidebar" class="sidebar">
-        <a href="index.html">HOME</a>
-        <a href="about-me.html">ABOUT ME</a>
-        <a href="gallery.html" class="active">GALLERY</a>
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="index.html">
+                    HOME
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="home-sec-list"
+                    aria-label="Expand Home Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="home-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="index.html#welcome" class="sidebar-item">
+                        Welcome to my little corner of the internet
+                    </a>
+                    <a href="index.html#short-intro" class="sidebar-item">
+                        A few things about me
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="about-me.html">
+                    ABOUT ME
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="aboutme-sec-list"
+                    aria-label="Expand About Me Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="aboutme-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="about-me.html#background" class="sidebar-item">
+                        Background
+                    </a>
+                    <a href="about-me.html#education" class="sidebar-item">
+                        Education
+                    </a>
+                    <a href="about-me.html#interests" class="sidebar-item">
+                        Interests
+                    </a>
+                    <a href="about-me.html#goals" class="sidebar-item">
+                        Goals
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="gallery.html" class="active">
+                    GALLERY
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="gallery-sec-list"
+                    aria-label="Expand About Me Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="gallery-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="gallery.html#gallery-intro" class="sidebar-item">
+                        Gallery Intro
+                    </a>
+                    <a href="gallery.html#gallery" class="sidebar-item">
+                        Gallery Grid
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <section id="gallery">
-        <div class="gallery-grid">
-            <figure class="gallery-item"
-                    data-title="Purple Flowers in Bali"
-                    data-details="Close-up of beautiful purple flowers in full bloom outdoors in Bali, Indonesia.">
-                <img src="assets/gallery/vibrant-purple-flowers-blooming-in-bali.jpg" alt="purple-flowers">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-flowers-blooming-in-bali-38126808/" target="_blank">Purple Flowers in Bali</a></figcaption>
-            </figure>
-            <figure class="gallery-item"
-                    data-title="Purple Aster Flowers in Autumn"
-                    data-details="Close-up of vibrant purple aster flowers blooming in autumn, capturing nature's beauty.">
-                <img src="assets/gallery/vibrant-purple-aster-flowers-in-autumn-close-up.jpg" alt="purple-aster-autumn">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-aster-flowers-in-autumn-close-up-40076722/" target="_blank">Purple Aster Flowers in Autumn</a></figcaption>
-            </figure>
-
-            <figure class="gallery-item"
-                    data-title="Colorful Chrysanthemums in Garden"
-                    data-details="Colorful pink and orange chrysanthemums in a lush garden setting.">
-                <img src="assets/gallery/vibrant-chrysanthemums-in-full-bloom.jpg" alt="chrysanthemums">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-chrysanthemums-in-full-bloom-40717438/" target="_blank">Colorful Chrysanthemums in Garden</a></figcaption>
-            </figure>
-            <figure class="gallery-item"
-                    data-title="Vibrant Garden Petunias in Bloom"
-                    data-details="Close-up of colorful petunias in full bloom, showcasing vibrant hues and lush garden setting.">
-                <img src="assets/gallery/vibrant-garden-petunias-in-bloom.jpg" alt="petunias">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-garden-petunias-in-bloom-30065555/" target="_blank">Petunias full bloom</a></figcaption>
-            </figure>
-
-            <figure class="gallery-item"
-                    data-title="Vibrant Purple Aster Flowers in Full Bloom"
-                    data-details="A close-up of vibrant purple aster flowers in full bloom with a soft, dreamy background.">
-                <img src="assets/gallery/vibrant-purple-aster-flowers-in-full-bloom.jpg" alt="">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-aster-flowers-in-full-bloom-39167650/" target="_blank">Emerald wave and shore</a></figcaption>
-            </figure>
-            <figure class="gallery-item"
-                    data-title="Waves along coastline"
-                    data-details="Stunning aerial view of turquoise waves and sandy beach at Port Macquarie, Australia.">
-                <img src="assets/gallery/pexels-chiara-salvi-715196718-29039765.jpg" alt="emerald-sea">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-foxglove-flowers-blooming-in-spring-41429579/" target="_blank">Emerald wave and shore</a></figcaption>
-            </figure>
-            
-            <figure class="gallery-item"
-                    data-title="Waves along coastline"
-                    data-details="Stunning aerial view of turquoise waves and sandy beach at Port Macquarie, Australia.">
-                <img src="assets/gallery/pexels-christina99999-40076722.jpg" alt="emerald-sea">
-                <figcaption><a href="https://www.pexels.com/photo/vibrant-foxglove-flowers-blooming-in-spring-41429579/" target="_blank">Emerald wave and shore</a></figcaption>
-            </figure>
-        </div>
-
-        <!-- Shared Expanded Image Viewer (Hidden by default) -->
-        <div id="image-modal" class="modal">
-          <div class="modal-card">
-            <button id="close-modal" class="close-btn">&times;</button>
-            <img id="modal-img" src="" alt="">
-            <div class="modal-details">
-              <h3 id="modal-title"></h3>
-              <p id="modal-text"></p>
+    <main>
+        <section id="gallery-intro" class="section paper">
+            <h1>A Gallery of Things I Admire</h1>
+        
+            <p>
+                A small collection of photographs featuring things I find
+                beautiful and interesting. I have a particular appreciation
+                for flowers, colors, and the little details found in nature.
+            </p>
+        
+            <p>
+                These photographs are collected from Pexels. Credit goes
+                to their respective photographers.
+            </p>
+        
+            <div class="gallery-grid">
+                <!-- Keep your existing gallery figures here. -->
             </div>
-          </div>
-        </div>
-    </section>
+        
+            <!-- Keep your existing image modal here. -->
+        </section>
+
+        <section id="gallery">
+            <div class="gallery-grid">
+                <figure class="gallery-item"
+                        data-title="Purple Flowers in Bali"
+                        data-details="Close-up of beautiful purple flowers in full bloom outdoors in Bali, Indonesia.">
+                    <img src="assets/gallery/vibrant-purple-flowers-blooming-in-bali.jpg" alt="purple-flowers">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-flowers-blooming-in-bali-38126808/" target="_blank">Purple Flowers in Bali</a></figcaption>
+                </figure>
+                <figure class="gallery-item"
+                        data-title="Purple Aster Flowers in Autumn"
+                        data-details="Close-up of vibrant purple aster flowers blooming in autumn, capturing nature's beauty.">
+                    <img src="assets/gallery/vibrant-purple-aster-flowers-in-autumn-close-up.jpg" alt="purple-aster-autumn">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-aster-flowers-in-autumn-close-up-40076722/" target="_blank">Purple Aster Flowers in Autumn</a></figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                        data-title="Colorful Chrysanthemums in Garden"
+                        data-details="Colorful pink and orange chrysanthemums in a lush garden setting.">
+                    <img src="assets/gallery/vibrant-chrysanthemums-in-full-bloom.jpg" alt="chrysanthemums">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-chrysanthemums-in-full-bloom-40717438/" target="_blank">Colorful Chrysanthemums in Garden</a></figcaption>
+                </figure>
+                <figure class="gallery-item"
+                        data-title="Vibrant Garden Petunias in Bloom"
+                        data-details="Close-up of colorful petunias in full bloom, showcasing vibrant hues and lush garden setting.">
+                    <img src="assets/gallery/vibrant-garden-petunias-in-bloom.jpg" alt="petunias">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-garden-petunias-in-bloom-30065555/" target="_blank">Petunias full bloom</a></figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                        data-title="Vibrant Purple Aster Flowers in Full Bloom"
+                        data-details="A close-up of vibrant purple aster flowers in full bloom with a soft, dreamy background.">
+                    <img src="assets/gallery/vibrant-purple-aster-flowers-in-full-bloom.jpg" alt="purple-aster">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-aster-flowers-in-full-bloom-39167650/" target="_blank">Purple Aster Flowers</a></figcaption>
+                </figure>
+                <figure class="gallery-item"
+                        data-title="Elegant Blue Plumbago Flowers in Bloom"
+                        data-details="Close-up of delicate blue Plumbago flowers, elegantly showcasing their vibrant petals against a dark, natural background.">
+                    <img src="assets/gallery/elegant-blue-plumbago-flowers-in-bloom.jpg" alt="blue-plumbago">
+                    <figcaption><a href="https://www.pexels.com/photo/elegant-blue-plumbago-flowers-in-bloom-41451061/" target="_blank"></a>Blue Plumbago Flowers</figcaption>
+                </figure>
+                
+                <figure class="gallery-item"
+                        data-title="Vibrant Foxglove Flowers Blooming in Spring"
+                        data-details="Purple foxglove flowers (Digitalis purpurea) in full bloom outdoors against a dark background.">
+                    <img src="assets/gallery/vibrant-foxglove-flowers-blooming-in-spring.jpg" alt="foxglove-flowers">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-foxglove-flowers-blooming-in-spring-41429579/" target="_blank">Foxglove Flowers</a></figcaption>
+                </figure>
+                <figure class="gallery-item"
+                        data-title="Vibrant Purple Ornamental Cabbages in Market Display"
+                        data-details="Close-up of vibrant purple ornamental cabbages in a market setting, showcasing lush foliage.">
+                    <img src="assets/gallery/vibrant-purple-ornamental-cabbage-display.jpg" alt="purple-ornamental-cabbage">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-purple-ornamental-cabbage-display-41080468/" target="_blank">Purple Ornamental Cabbages</a></figcaption>
+                </figure>
+                
+                <figure class="gallery-item"
+                        data-title="Vibrant Pink Desert Rose Flowers on Twisted Branches"
+                        data-details="Close-up of vibrant pink desert rose flowers on twisted branches, highlighting natural beauty.">
+                    <img src="assets/gallery/vibrant-desert-rose-flowers-on-twisted-branches.jpg" alt="desert-rose">
+                    <figcaption><a href="https://www.pexels.com/photo/vibrant-desert-rose-flowers-on-twisted-branches-41668054/" target="_blank">Desert Rose</a></figcaption>
+                </figure>
+                <figure class="gallery-item"
+                        data-title="Vibrant Pink Peach Blossoms Blooming in Spring"
+                        data-details="Close-up of vibrant pink peach blossoms blooming in springtime, showcasing nature's beauty.">
+                    <img src="assets/gallery/blooming-peach-blossoms-in-spring-light.jpg" alt="peach-blossoms">
+                    <figcaption><a href="https://www.pexels.com/photo/blooming-peach-blossoms-in-spring-light-41549013/" target="_blank">Peach Blossoms</a></figcaption>
+                </figure>
+            </div>
+
+            <!-- Shared Expanded Image Viewer (Hidden by default) -->
+            <div id="image-modal" class="modal">
+            <div class="modal-card">
+                <button id="close-modal" class="close-btn">&times;</button>
+                <img id="modal-img" src="" alt="">
+                <div class="modal-details">
+                <h3 id="modal-title"></h3>
+                <p id="modal-text"></p>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

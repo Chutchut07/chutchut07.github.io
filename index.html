@@ -22,7 +22,7 @@
     </div>
     <div id="nav-sidebar" class="sidebar">
         <div class="sidebar-group">
-            <div class="sidebar-item sidebar-entry">   
+            <div class="sidebar-item">   
                 <a href="index.html" class="active">
                     HOME
                 </a>
@@ -37,39 +37,111 @@
             
             <div id="home-sec-list" class="sidebar-list">
                 <div class="sidebar-list-inner">
-                    <a href="index.html#section-1" class="sidebar-item">
-                        SECTION 1
+                    <a href="index.html#welcome" class="sidebar-item">
+                        Welcome to my little corner of the internet
+                    </a>
+                    <a href="index.html#short-intro" class="sidebar-item">
+                        A few things about me
                     </a>
                 </div>
             </div>
         </div>
-        <!-- <a href="about-me.html">ABOUT ME</a>
-        <a href="gallery.html">GALLERY</a> -->
+        
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="about-me.html">
+                    ABOUT ME
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="aboutme-sec-list"
+                    aria-label="Expand About Me Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="aboutme-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="about-me.html#background" class="sidebar-item">
+                        Background
+                    </a>
+                    <a href="about-me.html#education" class="sidebar-item">
+                        Education
+                    </a>
+                    <a href="about-me.html#interests" class="sidebar-item">
+                        Interests
+                    </a>
+                    <a href="about-me.html#goals" class="sidebar-item">
+                        Goals
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar-group">
+            <div class="sidebar-item">   
+                <a href="gallery.html">
+                    GALLERY
+                </a>
+                <button
+                    class="sidebar-list-toggle"
+                    aria-expanded="false"
+                    aria-controls="gallery-sec-list"
+                    aria-label="Expand About Me Sections">
+                    &bigtriangledown;
+                </button>
+            </div>
+            
+            <div id="gallery-sec-list" class="sidebar-list">
+                <div class="sidebar-list-inner">
+                    <a href="gallery.html#gallery-intro" class="sidebar-item">
+                        Gallery Intro
+                    </a>
+                    <a href="gallery.html#gallery" class="sidebar-item">
+                        Gallery Grid
+                    </a>
+                </div>
+            </div>
+        </div>
     </div>
     
-    <section id="section-1" class="section paper">
-        <h2>A little about me</h2>
+    <main>
+        <section id="welcome" class="section paper">
+            <h1>Welcome to my little corner of the internet.</h1>
     
-        <h3>Things I enjoy</h3>
+            <p>
+                Hello! I'm Chadric, a student, programmer, and traditional
+                artist who enjoys turning ideas into something tangible.
+            </p>
     
-        <p>
-            I'm a student, programmer, and traditional artist.
-            I enjoy creating things and experimenting with ideas.
-        </p>
+            <p>
+                This website is a small collection of who I am, what I enjoy,
+                and the things I've created or found interesting along the way.
+                From programming experiments to sketches and photographs,
+                there's always something new to explore.
+            </p>
     
-        <small>
-            A small note: this website is still a work in progress.
-        </small>
+            <p class="handwritten">
+                ✎ Take a look around. There's more than meets the eye!
+            </p>
+        </section>
     
-        <p class="handwritten">
-            ✎ Remember to add more drawings here!
-        </p>
-    </section>
-
-    <div>
-        <p class="blue-text">A porfolio page</p>
-    </div>
-
-    <footer>all rights reserved 2026</footer>
+        <section id="short-intro" class="section paper">
+            <h2>A few things about me</h2>
+    
+            <ul>
+                <li>I enjoy programming and developing games.</li>
+                <li>I practice traditional drawing and illustration.</li>
+                <li>I love learning how things work.</li>
+                <li>I'm particularly fond of nature, flowers, and animals.</li>
+            </ul>
+    
+            <p>
+                Feel free to visit my <a href="about-me.html">About Me</a>
+                page or browse through my <a href="gallery.html">Gallery</a>.
+            </p>
+        </section>
+    </main>
 </body>
 </html>

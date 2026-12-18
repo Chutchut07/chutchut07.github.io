@@ -1,4 +1,4 @@
-const navSidebar = document.querySelector("nav-sidebar");
+const navSidebar = document.querySelector("#nav-sidebar");
 const sideNavBtn = document.getElementById("sidebar-button");
 
 sideNavBtn.addEventListener("click", () => {
@@ -7,12 +7,12 @@ sideNavBtn.addEventListener("click", () => {
 });
 
 navSidebar.addEventListener("click", (e) => {
-    const button = e.target.closest("sidebar-list-toggle");
+    const button = e.target.closest(".sidebar-list-toggle");
 
     if (!button || !navSidebar.contains(button)) return;
 
-    const group = button.closest("sidebar-group");
-    const list  = group.querySelector("sidebar-list");
+    const group = button.closest(".sidebar-group");
+    const list  = group.querySelector(".sidebar-list");
 
     const isExpanded = button.getAttribute("aria-expanded") === "true";
 
